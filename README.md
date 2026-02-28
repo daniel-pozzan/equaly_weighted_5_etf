@@ -1,0 +1,1 @@
+# equaly_weighted_5_etf
